@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gutlak - plánovač tréninků</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>gutlak — plánovač tréninků</h1>
+
+    <div id="auth" class="auth"></div>
+
+    <div id="weekInfo" class="muted"></div>
+
+    <div id="members"></div>
+
+    <div class="note">
+      Poznámka: Pořadí dní: Po, Út, St, Čt, Pá, So, Ne. Každou neděli v 20:00 se data resetují na další týden.
+    </div>
+
+    <div class="footer">
+      <button id="refreshBtn" class="btn">Aktualizovat</button>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

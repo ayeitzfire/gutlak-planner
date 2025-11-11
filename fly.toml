@@ -1,0 +1,24 @@
+app = "gutlak-planner"
+
+[build]
+  image = "node:18-bullseye"
+
+[env]
+  PORT = "3000"
+  TIMEZONE = "Europe/Prague"
+
+[[mounts]]
+  source = "data"
+  destination = "/app/data"
+
+[[services]]
+  internal_port = 3000
+  protocol = "tcp"
+
+  [[services.ports]]
+    handlers = ["http"]
+    port = 80
+
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = 443

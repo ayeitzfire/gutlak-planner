@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fb;
+  color: #222;
+  padding: 24px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+h1 { margin-top: 0; }
+.member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+.member:last-child { border-bottom: none; }
+.member .meta {
+  min-width: 180px;
+}
+.member .days {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+}
+.day input { width: 22px; height: 22px; }
+.btn {
+  padding: 8px 12px;
+  background: #2b8ef7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.muted { color: #666; font-size: 14px; margin-bottom: 12px; }
+.note { color: #444; margin-top: 14px; font-size: 14px; }
+.footer { margin-top: 12px; }
+.roles { color: #888; font-size: 13px; }
+.small { font-size: 13px; color: #666; }
+.auth { margin-bottom: 12px; }
+.authBox { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
+.authBox label { font-size: 14px; }
+.authBox input, .authBox select { padding: 6px; border-radius: 6px; border: 1px solid #ddd; }
+.smallBtn { padding: 4px 8px; font-size: 12px; margin-left: 8px; }
